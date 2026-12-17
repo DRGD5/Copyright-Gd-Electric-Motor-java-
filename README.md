@@ -1,1 +1,1 @@
-# Copyright-Gd-Electric-Motor-java-
+# Gd-Electric-Motor-java-
